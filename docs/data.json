@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-11 03:19:10",
+  "update_time": "2026-12-12 03:18:02",
   "strategy": "V5 - V1 & V4 重合股筛选",
   "v1_count": 1,
   "v4_count": 1,
@@ -8,12 +8,12 @@
     {
       "code": "603956",
       "name": "威派格",
-      "v1_price": 7.75,
-      "v1_change_pct": 2.51,
-      "v1_volume": 321856.25,
-      "v4_price": 7.75,
-      "v4_change_pct": 2.51,
-      "v4_volume": 321856.25,
+      "v1_price": 8.05,
+      "v1_change_pct": 3.87,
+      "v1_volume": 348840.0,
+      "v4_price": 8.05,
+      "v4_change_pct": 3.87,
+      "v4_volume": 348840.0,
       "v4_detail": {
         "BOLL_NOW": "月✓ 周✓ 日✓",
         "BOLL": "月✓ 周✓ 日✓",
